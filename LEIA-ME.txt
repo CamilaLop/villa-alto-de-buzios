@@ -1,0 +1,14 @@
+VILLA ALTO DE BÚZIOS — V1 COMPLETA
+
+Arquivos principais:
+- index.html
+- style.css
+- app.js
+- assets/ (todas as imagens e logos usadas pelo site)
+
+Para visualizar:
+1. Extraia TODO o conteúdo do ZIP para uma pasta.
+2. Não mova o index.html para fora da pasta.
+3. Abra index.html no navegador.
+
+Para publicar, envie a pasta inteira mantendo a mesma estrutura.
